@@ -1,0 +1,16 @@
+Task 5 - FastAPI Ticket Classifier
+==================================
+
+Health check: {'status': 'ok'}
+
+Single prediction:
+  Input: I was charged twice for my subscription payment
+  Output: {'category': 'it support', 'priority': 'high', 'confidence': 0.31}
+
+Batch prediction:
+  {'category': 'technical support', 'priority': 'medium', 'confidence': 0.28}
+  {'category': 'it support', 'priority': 'medium', 'confidence': 0.31}
+
+Empty text status code: 422 (expected 422)
+
+Tests: 4 passed (health, predict, empty text, batch)
